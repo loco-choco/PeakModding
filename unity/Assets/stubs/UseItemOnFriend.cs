@@ -1,0 +1,2 @@
+  class UseItemOnFriend : UnityEngine.MonoBehaviour {
+  }

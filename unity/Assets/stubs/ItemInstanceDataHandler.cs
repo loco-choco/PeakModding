@@ -1,0 +1,2 @@
+  class ItemInstanceDataHandler : RetrievableSingleton<ItemInstanceDataHandler> {
+  }

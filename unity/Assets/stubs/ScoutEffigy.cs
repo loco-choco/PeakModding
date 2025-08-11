@@ -1,0 +1,2 @@
+  class ScoutEffigy : Constructable {
+  }

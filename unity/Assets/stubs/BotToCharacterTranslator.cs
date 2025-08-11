@@ -1,0 +1,2 @@
+  class BotToCharacterTranslator : UnityEngine.MonoBehaviour {
+  }

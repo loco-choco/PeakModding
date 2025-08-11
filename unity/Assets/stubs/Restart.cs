@@ -1,0 +1,2 @@
+  class Restart : UnityEngine.MonoBehaviour {
+  }

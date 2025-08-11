@@ -1,0 +1,2 @@
+  class LavaRiverSFXPos : UnityEngine.MonoBehaviour {
+  }

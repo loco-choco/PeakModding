@@ -1,0 +1,2 @@
+  class PassOutPost : UnityEngine.MonoBehaviour {
+  }

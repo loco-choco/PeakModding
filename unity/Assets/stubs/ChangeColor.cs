@@ -1,0 +1,2 @@
+  class ChangeColor : UnityEngine.MonoBehaviour {
+  }

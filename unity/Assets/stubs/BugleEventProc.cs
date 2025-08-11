@@ -1,0 +1,2 @@
+  class BugleEventProc : UnityEngine.MonoBehaviour {
+  }

@@ -1,0 +1,3 @@
+  enum LuggageState {
+    Closed,
+    Open  }

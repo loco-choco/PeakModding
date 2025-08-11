@@ -1,0 +1,2 @@
+  class PlayModeToggler : UnityEngine.MonoBehaviour {
+  }

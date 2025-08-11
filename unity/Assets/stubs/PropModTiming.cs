@@ -1,0 +1,3 @@
+  enum PropModTiming {
+    Early,
+    Late  }

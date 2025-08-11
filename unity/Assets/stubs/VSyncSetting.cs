@@ -1,0 +1,2 @@
+  class VSyncSetting : CustomLocalizedEnumSetting<VSyncMode> {
+  }

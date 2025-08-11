@@ -1,0 +1,2 @@
+  class BiomeVariant : UnityEngine.MonoBehaviour {
+  }

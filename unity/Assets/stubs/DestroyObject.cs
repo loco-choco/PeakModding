@@ -1,0 +1,2 @@
+  class DestroyObject : UnityEngine.MonoBehaviour {
+  }

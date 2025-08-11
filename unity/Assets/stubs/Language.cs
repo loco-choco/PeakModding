@@ -1,0 +1,15 @@
+  enum Language {
+    English,
+    French,
+    Italian,
+    German,
+    SpanishSpain,
+    SpanishLatam,
+    BRPortuguese,
+    Russian,
+    Ukrainian,
+    SimplifiedChinese,
+    Japanese,
+    Korean,
+    Polish,
+    Turkish  }

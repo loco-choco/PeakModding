@@ -1,0 +1,2 @@
+  class AirportInviteFriendsKiosk : UnityEngine.MonoBehaviour {
+  }

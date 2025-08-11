@@ -1,0 +1,2 @@
+  class TiedBalloonCollision : UnityEngine.MonoBehaviour {
+  }

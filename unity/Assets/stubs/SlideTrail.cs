@@ -1,0 +1,2 @@
+  class SlideTrail : UnityEngine.MonoBehaviour {
+  }

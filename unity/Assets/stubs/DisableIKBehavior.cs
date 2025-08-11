@@ -1,0 +1,2 @@
+  class DisableIKBehavior : UnityEngine.StateMachineBehaviour {
+  }

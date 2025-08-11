@@ -1,0 +1,2 @@
+  class AOSetting : CustomLocalizedOffOnSetting {
+  }

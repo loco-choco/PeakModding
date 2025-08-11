@@ -1,0 +1,2 @@
+  class LodQuality : CustomLocalizedEnumSetting<Quality> {
+  }

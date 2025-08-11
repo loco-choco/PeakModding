@@ -1,0 +1,2 @@
+  class CannibalismSetting : CustomLocalizedOffOnSetting {
+  }

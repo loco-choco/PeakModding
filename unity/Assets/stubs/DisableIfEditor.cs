@@ -1,0 +1,2 @@
+  class DisableIfEditor : UnityEngine.MonoBehaviour {
+  }

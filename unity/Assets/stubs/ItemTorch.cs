@@ -1,0 +1,2 @@
+  class ItemTorch : UnityEngine.MonoBehaviour {
+  }

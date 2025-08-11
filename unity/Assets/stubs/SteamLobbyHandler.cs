@@ -1,0 +1,2 @@
+  class SteamLobbyHandler : GameService {
+  }

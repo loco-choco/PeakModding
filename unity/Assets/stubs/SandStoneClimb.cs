@@ -1,0 +1,2 @@
+  class SandStoneClimb : UnityEngine.MonoBehaviour {
+  }

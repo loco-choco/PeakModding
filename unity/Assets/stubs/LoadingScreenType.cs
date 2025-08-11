@@ -1,0 +1,3 @@
+  enum LoadingScreenType {
+    Basic,
+    Plane  }

@@ -1,0 +1,2 @@
+  class LanguageSetting : CustomLocalizedEnumSetting<Language> {
+  }

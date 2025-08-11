@@ -1,0 +1,2 @@
+  class OnItemStateChangedAction : ItemActionBase {
+  }

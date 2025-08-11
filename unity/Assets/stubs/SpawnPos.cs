@@ -1,0 +1,3 @@
+  enum SpawnPos {
+    BingBong,
+    RaycastPos  }

@@ -1,0 +1,2 @@
+  class LobbyTypeSetting : CustomLocalizedEnumSetting<LobbyType> {
+  }

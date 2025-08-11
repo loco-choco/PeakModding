@@ -1,0 +1,2 @@
+  class RespawnRandomScout : UnityEngine.MonoBehaviour {
+  }

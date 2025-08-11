@@ -1,0 +1,2 @@
+  class TriggerRelay : UnityEngine.MonoBehaviour {
+  }

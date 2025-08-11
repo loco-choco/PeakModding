@@ -1,0 +1,2 @@
+  class AddPointAtEndOfSpline : UnityEngine.MonoBehaviour {
+  }

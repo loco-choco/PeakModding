@@ -1,0 +1,2 @@
+  class Skelleton : UnityEngine.MonoBehaviour {
+  }

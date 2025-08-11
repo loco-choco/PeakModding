@@ -1,0 +1,2 @@
+  class BingBongStatus : UnityEngine.MonoBehaviour {
+  }

@@ -1,0 +1,2 @@
+  class HandVisual : UnityEngine.MonoBehaviour {
+  }

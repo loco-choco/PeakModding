@@ -1,0 +1,3 @@
+  enum StormType {
+    Rain,
+    Snow  }

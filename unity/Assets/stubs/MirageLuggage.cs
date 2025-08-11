@@ -1,0 +1,2 @@
+  class MirageLuggage : UnityEngine.MonoBehaviour {
+  }

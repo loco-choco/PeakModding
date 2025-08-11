@@ -1,0 +1,2 @@
+  class VersionString : UnityEngine.MonoBehaviour {
+  }

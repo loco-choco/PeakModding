@@ -1,0 +1,3 @@
+  enum SpawnMode {
+    SingleObject,
+    SpawnList  }

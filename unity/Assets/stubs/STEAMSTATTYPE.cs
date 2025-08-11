@@ -1,0 +1,18 @@
+  enum STEAMSTATTYPE {
+    NONE,
+    MealsCooked,
+    MoraleBoosts,
+    PitonsPlaced,
+    PoisonHealed,
+    HeightClimbed,
+    LoadedCosmeticsPreviously,
+    Cosmetic_Skin,
+    Cosmetic_Eyes,
+    Cosmetic_Mouth,
+    Cosmetic_Accessory,
+    Cosmetic_Outfit,
+    Cosmetic_Hat,
+    MaxAscent,
+    TimesPeaked,
+    BestTime,
+    TotalPagesRead  }

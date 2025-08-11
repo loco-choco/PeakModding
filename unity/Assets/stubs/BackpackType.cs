@@ -1,0 +1,3 @@
+  enum BackpackType {
+    Item,
+    Equipped  }

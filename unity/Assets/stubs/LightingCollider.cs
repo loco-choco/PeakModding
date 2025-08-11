@@ -1,0 +1,2 @@
+  class LightingCollider : UnityEngine.MonoBehaviour {
+  }

@@ -1,0 +1,10 @@
+  enum Flags {
+    NONE,
+    SPRINT,
+    ROPE_CLIMBING,
+    WALK_RIGHT,
+    WALK_LEFT,
+    WALK_FORWARD,
+    WALK_BACKWARD,
+    CLIMBING,
+    IS_GROUNDED  }

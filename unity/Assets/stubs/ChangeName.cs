@@ -1,0 +1,2 @@
+  class ChangeName : UnityEngine.MonoBehaviour {
+  }

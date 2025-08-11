@@ -1,0 +1,2 @@
+  class CharacterCarrying : UnityEngine.MonoBehaviour {
+  }

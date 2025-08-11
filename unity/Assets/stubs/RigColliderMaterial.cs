@@ -1,0 +1,3 @@
+  enum RigColliderMaterial {
+    Default,
+    Slippery  }

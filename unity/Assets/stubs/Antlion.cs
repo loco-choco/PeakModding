@@ -1,0 +1,2 @@
+  class Antlion : UnityEngine.MonoBehaviour {
+  }

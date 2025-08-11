@@ -1,0 +1,3 @@
+  enum VSyncMode {
+    None,
+    Enabled  }

@@ -1,0 +1,2 @@
+  class RunStarter : UnityEngine.MonoBehaviour {
+  }

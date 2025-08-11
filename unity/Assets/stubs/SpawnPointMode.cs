@@ -1,0 +1,3 @@
+  enum SpawnPointMode {
+    SingleList,
+    WeightedLists  }

@@ -1,0 +1,2 @@
+  class InLineInputPrompts : UnityEngine.MonoBehaviour {
+  }

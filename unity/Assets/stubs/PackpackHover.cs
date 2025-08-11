@@ -1,0 +1,2 @@
+  class PackpackHover : UnityEngine.MonoBehaviour {
+  }

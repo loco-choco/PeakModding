@@ -1,0 +1,3 @@
+  enum PropGrouperTiming {
+    Early,
+    Late  }

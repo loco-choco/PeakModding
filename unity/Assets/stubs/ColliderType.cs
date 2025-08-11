@@ -1,0 +1,3 @@
+  enum ColliderType {
+    Capsule,
+    Box  }

@@ -1,0 +1,2 @@
+  class MirrorReflectionScript : UnityEngine.MonoBehaviour {
+  }

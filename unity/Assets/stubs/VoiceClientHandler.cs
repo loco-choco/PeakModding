@@ -1,0 +1,2 @@
+  class VoiceClientHandler : UnityEngine.MonoBehaviour {
+  }

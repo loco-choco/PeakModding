@@ -1,0 +1,2 @@
+  class SyncedAnimation : UnityEngine.MonoBehaviour {
+  }

@@ -1,0 +1,2 @@
+  class pTest : UnityEngine.MonoBehaviour {
+  }

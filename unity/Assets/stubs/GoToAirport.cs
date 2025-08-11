@@ -1,0 +1,2 @@
+  class GoToAirport : UnityEngine.MonoBehaviour {
+  }

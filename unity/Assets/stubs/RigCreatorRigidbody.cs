@@ -1,0 +1,2 @@
+  class RigCreatorRigidbody : UnityEngine.MonoBehaviour {
+  }

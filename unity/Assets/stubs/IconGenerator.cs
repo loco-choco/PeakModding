@@ -1,0 +1,2 @@
+  class IconGenerator : UnityEngine.MonoBehaviour {
+  }

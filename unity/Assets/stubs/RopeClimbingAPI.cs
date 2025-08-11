@@ -1,0 +1,2 @@
+  class RopeClimbingAPI : UnityEngine.MonoBehaviour {
+  }

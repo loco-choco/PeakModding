@@ -1,0 +1,2 @@
+  class AnimatorValues : UnityEngine.MonoBehaviour {
+  }

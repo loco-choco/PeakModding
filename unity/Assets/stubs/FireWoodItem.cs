@@ -1,0 +1,2 @@
+  class FireWoodItem : UnityEngine.MonoBehaviour {
+  }

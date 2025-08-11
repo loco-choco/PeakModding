@@ -1,0 +1,33 @@
+  class CharacterAfflictions : Photon.Pun.MonoBehaviourPunCallbacks {
+    public System.Single[] currentStatuses;
+    public System.Single poisonReductionPerSecond;
+    public System.Single poisonReductionCooldown;
+    public System.Single drowsyReductionPerSecond;
+    public System.Single drowsyReductionCooldown;
+    public System.Single hotReductionPerSecond;
+    public System.Single hotReductionCooldown;
+    public System.Single hungerPerSecond;
+    public System.Single nightColdPerSecond;
+    public Character character;
+    public System.Collections.Generic.List<Peak.Afflictions.Affliction> afflictionList;
+    public UnityEngine.Transform headVfxTransform;
+    public UnityEngine.Color colorInjury;
+    public UnityEngine.Color colorCold;
+    public UnityEngine.Color colorCrab;
+    public UnityEngine.Color colorPoison;
+    public UnityEngine.Color colorCurse;
+    public UnityEngine.Color colorDrowsy;
+    public UnityEngine.Color colorHot;
+    public SFX_Instance injurySmall;
+    public SFX_Instance injuryMid;
+    public SFX_Instance injuryHeavy;
+    public SFX_Instance injuryIce;
+    public SFX_Instance injuryFire;
+    public SFX_Instance injuryPoison;
+    public SFX_Instance injuryHunger;
+    public System.Action<STATUSTYPE, System.Single> OnAddedStatus;
+    public System.Action<STATUSTYPE, System.Single> OnAddedIncrementalStatus;
+    public STATUSTYPE debugStatusType;
+    public System.Single STATUS_INCREMENT;
+    public System.Single MAX_TOTAL_STATUS;
+  }

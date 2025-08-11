@@ -1,0 +1,2 @@
+  class ControllerIconSetting : CustomLocalizedEnumSetting<IconMode> {
+  }

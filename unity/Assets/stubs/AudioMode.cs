@@ -1,0 +1,3 @@
+  enum AudioMode {
+    Stereo,
+    Mono  }

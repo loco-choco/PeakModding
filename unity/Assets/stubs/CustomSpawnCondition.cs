@@ -1,0 +1,2 @@
+  class CustomSpawnCondition : UnityEngine.MonoBehaviour {
+  }

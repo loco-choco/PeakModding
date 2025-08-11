@@ -1,0 +1,2 @@
+  class FRILerp : UnityEngine.MonoBehaviour {
+  }

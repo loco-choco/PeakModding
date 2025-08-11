@@ -1,0 +1,2 @@
+  class RenderScaleSetting : CustomLocalizedEnumSetting<RenderScaleQuality> {
+  }

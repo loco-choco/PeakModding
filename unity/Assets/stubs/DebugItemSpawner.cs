@@ -1,0 +1,2 @@
+  class DebugItemSpawner : UnityEngine.MonoBehaviour {
+  }

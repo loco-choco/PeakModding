@@ -1,0 +1,3 @@
+  enum Bound {
+    Outside,
+    Inside  }

@@ -1,0 +1,2 @@
+  class PersistentPlayerDataService : GameService {
+  }

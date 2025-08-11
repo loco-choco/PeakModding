@@ -1,0 +1,3 @@
+  enum LightModes {
+    Point,
+    Spot  }

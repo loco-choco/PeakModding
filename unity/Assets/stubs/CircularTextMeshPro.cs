@@ -1,0 +1,2 @@
+  class CircularTextMeshPro : UnityEngine.MonoBehaviour {
+  }

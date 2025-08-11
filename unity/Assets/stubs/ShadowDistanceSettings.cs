@@ -1,0 +1,2 @@
+  class ShadowDistanceSettings : CustomLocalizedEnumSetting<ShadowDistanceQuality> {
+  }

@@ -1,0 +1,2 @@
+  class AnimatedFunctions : UnityEngine.MonoBehaviour {
+  }

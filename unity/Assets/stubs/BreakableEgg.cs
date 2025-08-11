@@ -1,0 +1,2 @@
+  class BreakableEgg : Breakable {
+  }

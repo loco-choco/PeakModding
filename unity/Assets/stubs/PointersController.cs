@@ -1,0 +1,2 @@
+  class PointersController : UnityEngine.MonoBehaviour {
+  }
